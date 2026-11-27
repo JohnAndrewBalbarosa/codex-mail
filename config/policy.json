@@ -1,0 +1,12 @@
+{
+  "allowed_attachment_roots": ["attachments"],
+  "blocked_extensions": [".bat", ".cmd", ".com", ".dll", ".exe", ".js", ".lnk", ".msi", ".ps1", ".scr", ".vbs"],
+  "blocked_name_fragments": [".env", "credentials", "id_rsa", "private_key", "refresh_token", "secret"],
+  "trusted_recipient_domains": [],
+  "block_untrusted_recipient_domains": false,
+  "max_body_bytes": 1048576,
+  "max_attachment_bytes": 26214400,
+  "max_recipients": 10,
+  "max_sends_per_10_minutes": 5,
+  "log_max_bytes": 1048576
+}

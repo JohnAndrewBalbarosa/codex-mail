@@ -1,0 +1,53 @@
+.tools/
+.state/
+attachments/
+var/
+config/accounts.toml
+*.eml
+*.tmp
+
+
+# Local-only state, credentials, dependencies, and generated output.
+.env
+.env.*
+!.env.example
+!.env.template
+.venv/
+node_modules/
+target/
+dist/
+build/
+out/
+var/
+.state/
+.tools/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+*.pyc
+*.log
+*.jsonl
+*.sqlite*
+*.db
+*.eml
+attachments/
+backups/
+.backups/
+*storage-state*.json
+*storage_state*.json
+*cookies*.json
+config/accounts.toml
+
+# Stray local account configuration.
+/C
+
+# Machine-local observability identity stays local.
+/observability.project.toml
+
+# Local key material.
+*.pem
+*.key
+*.p12
+*.pfx

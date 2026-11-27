@@ -1,0 +1,1 @@
+"""Codex Mail test package."""
